@@ -2,6 +2,13 @@
 
 Bu proje, bir telefon bayisinin günlük işlerini (sipariş alma, teknik servis takibi, stok yönetimi ve iletişim) web üzerinden yürütebilmesi için geliştirilmiştir. **TBL331: Veritabanı Yönetim Sistemleri** dersi dönem projesi olarak hazırlanmıştır ve arka planda **PostgreSQL** veritabanı kullanmaktadır.
 
+## Ekran Görüntüleri
+
+![Arayüz 1](docs/screenshots/arayuz-1.png)
+![Arayüz 2](docs/screenshots/arayuz-2.png)
+![Arayüz 3](docs/screenshots/arayuz-3.png)
+![Arayüz 4](docs/screenshots/arayuz-4.png)
+
 ## 1. Problem Tanımı
 
 Küçük telefon bayilerinde stok takibi, müşteri siparişleri ve teknik servis süreçleri çoğunlukla kâğıt üzerinde veya excel tablolarıyla yürütülüyor. Bu da ciddi sorunlara yol açıyor: hangi ürünün ne kadar kaldığını anlık göremiyorsunuz, müşteri cihazının servis durumunu takip etmek zorlaşıyor, ciro hesabı yapmak için saatler harcıyorsunuz.
